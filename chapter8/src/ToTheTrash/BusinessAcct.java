@@ -2,7 +2,7 @@
 
 Program: BusinessAcct.java          Last Date of this Revision: December, 6, 2026
 
-Purpose: ????
+Purpose: 
 
 Author: Leif Martin 
 School: CHHS

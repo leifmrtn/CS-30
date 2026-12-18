@@ -1,21 +1,12 @@
-/*
- * 
- *Create PersonalAcct and BusinessAcct classes that inherit the Account class presented in Chapter 8.
-A personal account requires a minimum balance of $100. If the balance falls below this amount, then
-$2.00 is charged (withdrawn) to the account. A business account requires a minimum balance of $500,
-otherwise the account is charged $10. Create client code 
- * 
- * 
- * 
- * 
- * 
- */
 
 /*
 
 Program: Account.java          Last Date of this Revision: December, 6, 2026
 
-Purpose: ????
+Purpose: Create PersonalAcct and BusinessAcct classes that inherit the Account class presented in Chapter 8.
+A personal account requires a minimum balance of $100. If the balance falls below this amount, then
+$2.00 is charged (withdrawn) to the account. A business account requires a minimum balance of $500,
+otherwise the account is charged $10. Create client code 
 
 Author: Leif Martin 
 School: CHHS
